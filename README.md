@@ -1,5 +1,7 @@
 # Hanzo KMS Node.js SDK
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/node-sdk&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/node-sdk&ref=main&action=edit)
+
 The official Node.js SDK for [Hanzo KMS](https://kms.hanzo.ai) — the org-scoped
 secret store served by [luxfi/kms](https://github.com/luxfi/kms).
 
