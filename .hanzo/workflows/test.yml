@@ -10,7 +10,7 @@ on:
 jobs:
     test:
         name: Build + contract tests
-        runs-on: ubuntu-22.04
+        runs-on: linux-amd64
         steps:
             - name: Checkout repo
               uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11 # v4.1.1
